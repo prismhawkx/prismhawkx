@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi, I'm prismhawkx 👋
 
-<!--
-**prismhawkx/prismhawkx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Reads the source, then the docs, then the source again. Based in Seminyak.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Growing a collection of single-purpose web tools
+- 🧪 Testing edge cases before they reach production
+- 🤝 Happy to collaborate on indie tools and libraries
+- ✨ Focused on speed, clarity, and zero bloat
+
+![REACT ROUTER](https://img.shields.io/badge/REACT%20ROUTER-a855f7?style=for-the-badge) ![PRISMA](https://img.shields.io/badge/PRISMA-a855f7?style=for-the-badge) ![TAILWIND](https://img.shields.io/badge/TAILWIND-a855f7?style=for-the-badge) ![REMIX](https://img.shields.io/badge/REMIX-a855f7?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prismhawkx&theme=dracula" alt="prismhawkx GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prismhawkx&theme=dracula" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=prismhawkx&theme=shades-of-purple&hide_border=true&background=0D1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" alt="prismhawkx streak" />
+
+#### Currently
+
+- 🎮 retro games when the build breaks
+- 📥 slowly emptying the unread tab pile
+- 🍜 hunting for the best noodles nearby
+
+---
+
+![Followers](https://img.shields.io/github/followers/prismhawkx?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40PRISMHAWKX-a855f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prismhawkx)
+
+<sub>Fork it, break it, tell me what you learn.</sub>
